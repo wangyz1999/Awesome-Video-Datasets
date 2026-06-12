@@ -595,6 +595,10 @@ car and Repotting a plant*
 [[Paper](https://arxiv.org/pdf/2105.08276.pdf)][[Homepage](https://doc-doc.github.io/docs/nextqa.html)] </br>
 *5440 videos with average length of 44s and about 52K manually annotated question-answer pairs grouped into causal (48%),temporal (29%) and descriptive (23%) questions*
 
+* **GameplayQA**: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents (ACL 2026) </br>
+[[Paper](https://arxiv.org/abs/2603.24329)][[Homepage](https://hats-ict.github.io/gameplayqa/)][[Code](https://github.com/HATS-ICT/GameplayQA)][[Dataset](https://huggingface.co/datasets/wangyz1999/GameplayQA)] </br>
+*~2.4K QA pairs across 15 task categories of decision-dense, POV-synced multi-agent 3D gameplay video for video question answering*
+
 ## Action Segmentation
 * **A2D**: Can Humans Fly? Action Understanding with Multiple Classes of Actors (CVPR 2015) </br>
 [[Paper](https://www.cs.rochester.edu/~cxu22/p/cvpr2015_a2d_paper.pdf)][[Homepage](https://web.eecs.umich.edu/~jjcorso/r/a2d/)] </br>
